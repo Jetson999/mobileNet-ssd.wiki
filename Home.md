@@ -17,5 +17,6 @@ Welcome to the mobileNet-ssd wiki!
 * Tensorflow c++
 * * ![tensorflow-c++](https://github.com/haosen9527/mobileNet-ssd/blob/master/result-Img/tf-c%2B%2B.png)
 * Tensorflow python
-* * 
+* * ![python](https://github.com/haosen9527/mobileNet-ssd/blob/master/result-Img/tf_python.png)
 * Opencv dnn
+* * ![opencv](https://github.com/haosen9527/mobileNet-ssd/blob/master/result-Img/tf-opencv.png)
