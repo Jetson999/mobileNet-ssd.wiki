@@ -15,5 +15,7 @@ Welcome to the mobileNet-ssd wiki!
 * * Tensorflow python : detection time : 5916.458 ms
 ### 效果展示
 * Tensorflow c++
+* * ![tensorflow-c++](https://github.com/haosen9527/mobileNet-ssd/blob/master/result-Img/tf-c%2B%2B.png)
 * Tensorflow python
+* * 
 * Opencv dnn
