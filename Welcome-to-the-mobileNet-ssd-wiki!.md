@@ -1,4 +1,4 @@
-# Welcome to the mobileNet-ssd wiki!
+
 ## tensorflow模型预测对比总结
 ### 将通过以下的方法进行模型预测部分的实现
 * Tensorflow c++
